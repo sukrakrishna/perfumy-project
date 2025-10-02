@@ -1,0 +1,108 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+nav{
+    background-color: rgb(235, 125, 125);
+    color: white;
+    padding: 20px;
+    margin-left: 0%
+    }
+
+
+ul{
+    margin-left: 65%;
+}
+
+
+li,ul,h1{
+    display: inline;
+}
+
+li{
+    color: rgb(120, 78, 78);
+    cursor: pointer;
+}
+
+li:hover{
+    color: white;
+}
+
+input{
+    width: 60%;
+    padding: 15px;
+}
+
+.ss{
+    padding: 50px;
+    text-align: center;
+    
+    
+}
+
+
+.box{
+    border:none;
+    border-width: 2px;
+    
+    display: inline-block;
+    width: 225px;
+    background-color:rgb(247, 161, 161);
+}
+
+.products{
+    text-align: center;
+}
+
+
+.box:hover{
+    border-color:rgb(223, 103, 103);
+    background-color:rgb(235, 125, 125);
+    color: white;
+    cursor: pointer;
+     
+}
+
+.aboutus{
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.box{
+    margin-left: 20px;
+    border-radius: 20px;
+}
+
+.contactus{
+    padding: 20px;
+}
+
+
+.butt{
+    margin-left: 0%;
+}
+
+
+
+.hj {
+  color: white;
+  text-shadow: 2px 2px 4px #f2ff7e;
+}
+
+p{
+  color: white;
+  text-shadow: 2px 2px 4px #faffce;
+}
+
+.box{
+    margin-top: 20px;
+}
+
+
+input{
+    border-radius: 20px;
+    border: none;
+}
